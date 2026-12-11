@@ -89966,5 +89966,55 @@
     "default": "0",
     "recovered_default": true,
     "thumbs": true
+  },
+  "9701150": {
+    "faces": [
+      "6",
+      "4",
+      "1",
+      "3",
+      "5",
+      "2",
+      "0"
+    ],
+    "box": [
+      2086,
+      1368,
+      187,
+      186
+    ],
+    "size": [
+      4218,
+      3984
+    ],
+    "default": "0",
+    "recovered_default": true,
+    "thumbs": true
+  },
+  "900565": {
+    "faces": [
+      "3",
+      "4",
+      "7",
+      "1",
+      "8",
+      "6",
+      "2",
+      "5",
+      "0"
+    ],
+    "box": [
+      1860,
+      979,
+      133,
+      138
+    ],
+    "size": [
+      3754,
+      3272
+    ],
+    "default": "0",
+    "recovered_default": true,
+    "thumbs": true
   }
 }
